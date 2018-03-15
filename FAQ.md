@@ -36,3 +36,7 @@ If you are sure that settings are correct, you should check this: https://github
 If the problem only occurs in osu!, then disable the "Map absolute raw input to osu! window" from the osu's settings.
 
 ***
+
+### Q: I have read this FAQ, but i still have a problem with the driver!
+
+You can report the driver issues to here: https://github.com/hawku/TabletDriver/issues
