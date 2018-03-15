@@ -11,7 +11,7 @@ Set the rotation to 180 degrees. That will rotate the tablet area 180 degrees.
 
 Small amount of shaking is to be expected with this driver, even when the pen is stationary.
 
-Every graphics tablet does have some amount of noise in the pen position signal. Shaking will get worse when you lift the pen higher.
+Every graphics tablet does have some amount of noise in the pen position signal. Shaking will get worse when you lift the pen higher. Some tablets might have more noise than others, even if the tablet model is the same.
 
 Wacom drivers will smooth out the smaller shakes, but this driver doesn't do that.
 
