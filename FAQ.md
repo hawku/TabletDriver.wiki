@@ -17,6 +17,21 @@ Wacom drivers will smooth out the smaller shakes, but this driver doesn't do tha
 
 ***
 
+### Q: What does the smoothing filter do?
+
+Smoothing filter calculates average position for the cursor.
+
+The filter latency value is an approximation of how much time it will take the cursor to reach the current pen position.
+
+Higher latency will smooth out the cursor movement, but limits how fast the cursor can change the position.
+
+Filter latency value of from 15 to 25 milliseconds should be close to some Wacom drivers.
+
+Currently the smoothing calculation runs at 500 Hz, so it should show 500 packets/sec in the osu! raw input settings.
+
+***
+
+
 ### Q: I've installed VMulti driver, but i get an error: "Can't open VMulti device"
 VMulti driver is from the XP-Pen's installation package so you could try this:
 
