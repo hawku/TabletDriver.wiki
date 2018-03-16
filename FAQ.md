@@ -19,7 +19,7 @@ Wacom drivers will smooth out the smaller shakes, but this driver doesn't do tha
 
 ### Q: What does the smoothing filter do?
 
-Smoothing filter calculates average position for the cursor.
+Smoothing filter calculates average cursor position.
 
 The filter latency value is an approximation of how much time it will take the cursor to reach the current pen position.
 
