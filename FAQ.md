@@ -25,7 +25,7 @@ The filter latency value is an approximation of how much time it will take the c
 
 Higher latency will smooth out the cursor movement, but limits how fast the cursor can change the position.
 
-Filter latency value of from 15 to 25 milliseconds should be close to some Wacom drivers.
+Filter latency value between 15 and 25 milliseconds should be close to some Wacom drivers.
 
 Currently the smoothing calculation runs at 500 Hz, so it should show 500 packets/sec in the osu! raw input settings.
 
