@@ -27,7 +27,9 @@ Higher latency will smooth out the cursor movement, but limits how fast the curs
 
 Filter latency value between 15 and 25 milliseconds should be close to some Wacom drivers.
 
-Currently the smoothing calculation runs at 500 Hz, so it should show 500 packets/sec in the osu! raw input settings.
+Default rate for the smoothing calculation is 250 Hz, so it should show 250 packets/sec in the osu! raw input settings.
+
+You can set the rate to 500 Hz on most computers but some might have problems with higher filter rates.
 
 ***
 
