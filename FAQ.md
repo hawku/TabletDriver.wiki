@@ -29,7 +29,7 @@ Filter latency value between 15 and 25 milliseconds should be close to some Waco
 
 Default rate for the smoothing calculation is 250 Hz, so it should show 250 packets/sec in the osu! raw input settings.
 
-You can set the rate to 500 Hz on most computers but some might have problems with higher filter rates.
+It is possible to set the rate to 500 Hz, but lower end computers might have problems with the higher update rates.
 
 ***
 
