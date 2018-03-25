@@ -3,7 +3,7 @@
 ***
 
 ### Q: Where is the left handed mode? 
-Set the rotation to 180 degrees. That will rotate the tablet area 180 degrees.
+Enable the "Left handed (Inverted)" option and set the rotation to 0 degrees.
 
 ***
 
