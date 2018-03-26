@@ -33,6 +33,13 @@ It is possible to set the rate to 500 Hz, but lower end computers might have pro
 
 ***
 
+### Q: Driver Stopped, Restarting! Tablet not found! Init failed!
+
+Check the GitHub issues [#1](https://github.com/hawku/TabletDriver/issues/1) and [#35](https://github.com/hawku/TabletDriver/issues/35)
+
+
+
+***
 
 ### Q: I've installed VMulti driver, but i get an error: "Can't open VMulti device"
 VMulti driver is from the XP-Pen's installation package so you could try this:
