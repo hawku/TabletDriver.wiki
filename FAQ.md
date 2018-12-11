@@ -13,7 +13,7 @@ Small amount of shaking is to be expected with this driver, even when the pen is
 
 Every graphics tablet does have some amount of noise in the pen position signal. Shaking will get worse when you lift the pen higher. Some tablets might have more noise than others, even if the tablet model is the same.
 
-Wacom drivers will smooth out the smaller shakes, but this driver doesn't do that.
+You can enable the noise filter to reduce the amount of shaking.
 
 ***
 
@@ -45,7 +45,7 @@ Check the GitHub issues [#1](https://github.com/hawku/TabletDriver/issues/1) and
 VMulti driver is from the XP-Pen's installation package so you could try this:
 
 1. Run `remove_vmulti_driver.bat` to uninstall the VMulti driver
-2. Install: https://www.xp-pen.com/upload/download/20180130/XP-PenWin(20180130).zip
+2. Install: https://www.xp-pen.com/upload/download/20181019/osuWin(20181019).zip
 3. Kill processes PentabletService.exe and PenTablet.exe with the Windows Task Manager
 4. Remove PentabletService.exe and PenTablet.exe from the Pentablet folder (C:\Program Files\Pentablet)
 
